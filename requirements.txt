@@ -1,0 +1,12 @@
+langchain
+groq
+openai
+kimi
+langchain-openai
+azure-identity
+azure-data-tables
+nltk
+flair
+streamlit
+faiss-cpu
+langchain-huggingface
